@@ -1,27 +1,27 @@
 class OutlineCli < Formula
   desc "Agent-friendly CLI for Outline document CRUD"
   homepage "https://github.com/pirabyte/outline-cli"
-  version "0.1.3"
+  version "0.1.4"
 
   on_macos do
     on_arm do
-      url "https://github.com/pirabyte/outline-cli/releases/download/v0.1.3/outline-darwin-arm64.tar.gz"
-      sha256 "8fcd31f5aa2b864993c899e27ff1aa79b8cc6e911aa37e6e7a445dcb2b314f96"
+      url "https://github.com/pirabyte/outline-cli/releases/download/v0.1.4/outline-darwin-arm64.tar.gz"
+      sha256 "d40799730083611eedd59f7a0eaac65cc0e329e0c52d1049f854106fd6db1f72"
     end
     on_intel do
-      url "https://github.com/pirabyte/outline-cli/releases/download/v0.1.3/outline-darwin-x64.tar.gz"
-      sha256 "ddf0e60c97da27cfa3666a633d9ad25e5500e98bdc31f79a0fc6d4bba09518cc"
+      url "https://github.com/pirabyte/outline-cli/releases/download/v0.1.4/outline-darwin-x64.tar.gz"
+      sha256 "498349f54647342716478b242dedf5b36b0ff9b3008c150f27a6b12e0f189d98"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pirabyte/outline-cli/releases/download/v0.1.3/outline-linux-arm64.tar.gz"
-      sha256 "267634e72fa28dc949ffec06a3346a741fa4b026daecd1d4cc01abc0497bd8d1"
+      url "https://github.com/pirabyte/outline-cli/releases/download/v0.1.4/outline-linux-arm64.tar.gz"
+      sha256 "cdbfd413df7842969b0ae3aa0b2e3d7b1c738e8eb10398cfdd19f18242017220"
     end
     on_intel do
-      url "https://github.com/pirabyte/outline-cli/releases/download/v0.1.3/outline-linux-x64.tar.gz"
-      sha256 "e20f7ff3c9f254301a3e0d4e0f2dfdbec3d3546b65310e2707be8d6762d49858"
+      url "https://github.com/pirabyte/outline-cli/releases/download/v0.1.4/outline-linux-x64.tar.gz"
+      sha256 "75311cf6510047f28912f04fbf2330485beebf4290691881f632c921c078cda2"
     end
   end
 
